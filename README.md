@@ -1,1 +1,1 @@
-# Member 1 of Group O(10)
+# Member 1 of Group T(n)
