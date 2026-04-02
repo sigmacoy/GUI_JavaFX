@@ -23,11 +23,11 @@ public class Controller {
 
     public void initialize(){
         messageLabel.setText("");
-        nameField.textProperty().addListener((obs, old, newVal) -> updateProgress());
-        birthField.textProperty().addListener((obs, old, newVal) -> updateProgress());
-        genderField.textProperty().addListener((obs, old, newVal) -> updateProgress());
-        numberField.textProperty().addListener((obs, old, newVal) -> updateProgress());
-        emailField.textProperty().addListener((obs, old, newVal) -> updateProgress());
+        nameField.textProperty().addListener((_, _, _) -> updateProgress());
+        birthField.textProperty().addListener((_, _, _) -> updateProgress());
+        genderField.textProperty().addListener((_, _, _) -> updateProgress());
+        numberField.textProperty().addListener((_, _, _) -> updateProgress());
+        emailField.textProperty().addListener((_, _, _) -> updateProgress());
     }
 
     private void updateProgress() {
