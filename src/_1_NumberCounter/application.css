@@ -1,0 +1,16 @@
+/*
+#lbl_counter {
+    -fx-font-size: 24px;
+}
+*/
+
+/*
+    THIS IS FOR .setID() Testing ONLY
+
+    This still work regardless gina setID or not
+    Making .setID redundant
+*/
+
+#countLabel {
+    -fx-font-size: 30px;
+}

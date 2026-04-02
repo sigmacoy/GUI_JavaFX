@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="_3_CharacterRemover.Controller">
+   <children>
+      <CheckBox fx:id="vowelCheckbox" layoutX="95.0" layoutY="168.0" mnemonicParsing="false" text="Vowels">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </CheckBox>
+      <Button layoutX="256.0" layoutY="236.0" mnemonicParsing="false" onAction="#remove" prefHeight="39.0" prefWidth="87.0" text="Remove">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Button>
+      <Label fx:id="textLabel" alignment="CENTER" layoutX="89.0" layoutY="73.0" text="ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789">
+         <font>
+            <Font size="19.0" />
+         </font>
+      </Label>
+      <CheckBox fx:id="consonantCheckbox" layoutX="239.0" layoutY="168.0" mnemonicParsing="false" text="Consonants">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="numberCheckbox" layoutX="402.0" layoutY="168.0" mnemonicParsing="false" text="Numbers">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </CheckBox>
+      <Button layoutX="257.0" layoutY="299.0" mnemonicParsing="false" onAction="#restore" prefHeight="39.0" prefWidth="87.0" text="Restore">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

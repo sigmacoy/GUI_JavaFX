@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="440.0" prefWidth="456.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="_4_FoodOrderSystem.Controller">
+   <children>
+      <Button layoutX="184.0" layoutY="346.0" mnemonicParsing="false" onAction="#order" prefHeight="27.0" prefWidth="100.0" text="Order">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="97.0" layoutY="55.0" prefHeight="27.0" prefWidth="62.0" text="Foods " textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="21.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="271.0" layoutY="55.0" prefHeight="27.0" prefWidth="100.0" text="Discounts" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="21.0" />
+         </font>
+      </Label>
+      <VBox layoutX="53.0" layoutY="107.0" prefHeight="212.0" prefWidth="100.0">
+         <children>
+            <CheckBox fx:id="cPizza" mnemonicParsing="false" prefHeight="18.0" prefWidth="100.0" text="Pizza" />
+            <Separator orientation="VERTICAL" prefHeight="19.0" prefWidth="100.0" />
+            <CheckBox fx:id="cBurger" mnemonicParsing="false" prefHeight="18.0" prefWidth="100.0" text="Burger" />
+            <Separator orientation="VERTICAL" prefHeight="19.0" prefWidth="100.0" />
+            <CheckBox fx:id="cFries" mnemonicParsing="false" prefHeight="18.0" prefWidth="100.0" text="Fries" />
+            <Separator orientation="VERTICAL" prefHeight="19.0" prefWidth="100.0" />
+            <CheckBox fx:id="cSoftDrinks" mnemonicParsing="false" prefHeight="18.0" prefWidth="100.0" text="Soft Drinks" />
+            <Separator orientation="VERTICAL" prefHeight="19.0" prefWidth="100.0" />
+            <CheckBox fx:id="cTea" mnemonicParsing="false" prefHeight="18.0" prefWidth="100.0" text="Tea" />
+            <Separator orientation="VERTICAL" prefHeight="19.0" prefWidth="100.0" />
+            <CheckBox fx:id="cSundae" mnemonicParsing="false" prefHeight="18.0" prefWidth="100.0" text="Sundae" />
+         </children>
+      </VBox>
+      <VBox layoutX="165.0" layoutY="107.0" prefHeight="212.0" prefWidth="100.0">
+         <children>
+            <Label prefHeight="19.0" prefWidth="74.0" text="Php 100" />
+            <Separator orientation="VERTICAL" prefHeight="19.0" prefWidth="100.0" />
+            <Label prefHeight="19.0" prefWidth="74.0" text="Php 80" />
+            <Separator orientation="VERTICAL" prefHeight="19.0" prefWidth="100.0" />
+            <Label prefHeight="19.0" prefWidth="74.0" text="Php 65" />
+            <Separator orientation="VERTICAL" prefHeight="15.0" prefWidth="100.0" />
+            <Label prefHeight="19.0" prefWidth="74.0" text="Php 55" />
+            <Separator orientation="VERTICAL" prefHeight="19.0" prefWidth="100.0" />
+            <Label prefHeight="19.0" prefWidth="74.0" text="Php 50" />
+            <Separator orientation="VERTICAL" prefHeight="19.0" prefWidth="100.0" />
+            <Label prefHeight="19.0" prefWidth="74.0" text="Php 40" />
+         </children>
+      </VBox>
+      <VBox layoutX="284.0" layoutY="107.0" prefHeight="212.0" prefWidth="100.0">
+         <children>
+            <RadioButton fx:id="rbNone" mnemonicParsing="false" text="None" />
+            <Separator orientation="VERTICAL" prefHeight="19.0" prefWidth="100.0" />
+            <RadioButton fx:id="rb5" mnemonicParsing="false" text="5% Off" />
+            <Separator orientation="VERTICAL" prefHeight="19.0" prefWidth="100.0" />
+            <RadioButton fx:id="rb10" mnemonicParsing="false" text="10% Off" />
+            <Separator orientation="VERTICAL" prefHeight="19.0" prefWidth="100.0" />
+            <RadioButton fx:id="rb15" mnemonicParsing="false" text="15% Off" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

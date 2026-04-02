@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="230.0" prefWidth="420.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="_8_PasswordValidator.Controller">
+   <children>
+      <PasswordField fx:id="passwordTextField" layoutX="53.0" layoutY="76.0" prefHeight="26.0" prefWidth="315.0" />
+      <Label fx:id="statusLabel" alignment="CENTER" contentDisplay="CENTER" layoutX="15.0" layoutY="141.0" prefHeight="17.0" prefWidth="386.0" text="Password must be 8 characters long" textAlignment="CENTER" textFill="RED" />
+   </children>
+</AnchorPane>
